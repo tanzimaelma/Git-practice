@@ -1,2 +1,2 @@
 def cal_bill():
-    pass
+    print("bill")
